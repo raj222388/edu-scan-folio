@@ -1,4 +1,38 @@
-# Welcome to your Lovable project
+# Edu Scan Folio
+
+A web application for managing student and teacher records with an authenticated dashboard and a separate student details page.
+
+## Application structure
+
+- Authenticated home dashboard
+- Student and teacher listing routes
+- Student detail page
+- Sign-in and client-side protected routes
+
+### Main routes
+
+- `/` — dashboard
+- `/students` — students
+- `/student/:id` — student detail
+- `/teachers` — teachers
+- `/auth` — sign-in
+
+## Local development
+
+```bash
+git clone https://github.com/raj222388/edu-scan-folio.git
+cd edu-scan-folio
+npm ci
+npm run dev
+```
+
+To build the application, run `npm run build`. For lint checks, run `npm run lint`.
+
+Configure the environment for your own authorized backend before testing connected functionality. Never commit service-role keys, private credentials, or other secrets.
+
+> The routes listed above are documented from the source code; end-to-end runtime behavior has not been verified in this documentation update.
+
+## Development workflow
 
 ## Project info
 
@@ -71,3 +105,4 @@ Yes, you can!
 To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
 
 Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+
